@@ -1,0 +1,5 @@
+#!/usr/bin/env ruby
+require 'bundler/setup'
+require 'aurora_cms'
+puts 'AuroraCMS console loaded.'
+require 'irb'; IRB.start
